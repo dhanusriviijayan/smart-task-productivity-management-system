@@ -1,0 +1,22 @@
+// This file contains route definitions for the API endpoints, organizing the routes for authentication, tasks, notifications, and dashboard statistics.
+
+const express = require('express');
+const router = express.Router();
+const authRoutes = require('./auth');
+const taskRoutes = require('./tasks');
+const notificationRoutes = require('./notifications');
+const dashboardRoutes = require('./dashboard');
+
+// Authentication routes
+router.use('/auth', authRoutes);
+
+// Task management routes
+router.use('/tasks', taskRoutes);
+
+// Notification routes
+router.use('/notifications', notificationRoutes);
+
+// Dashboard statistics routes
+router.use('/dashboard', dashboardRoutes);
+
+module.exports = router;
